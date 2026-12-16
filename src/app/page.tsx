@@ -52,7 +52,7 @@ export default async function Home() {
             <p>Sou poeta, publicitário e pedagogo, com especialização em Gerontologia. Escrevo desde menino: aos treze anos imaginei em versos um homem de cabelos prateados que procurava a própria história. Hoje reencontro aquelas palavras com novos sentidos.</p>
             <p>Criei o Método Néctar de Letramento Digital, apresentado num congresso internacional de Universidades da Terceira Idade em Québec, no Canadá. Ensinei em instituições como a Escola Superior do Ministério Público da União, o Governo do Ceará e a Prefeitura de Fortaleza, e aprendi com cada aluno que a educação transforma quem aprende e quem ensina.</p>
             <ul className="lp-stats">
-              <li><b>1997</b><span>ensinando o público 50+</span></li>
+              <li><b>Desde 1997</b><span>ensinando o público 50+</span></li>
               <li><b>11</b><span>livros publicados</span></li>
               <li><b>Canadá</b><span>Método Néctar apresentado em congresso internacional</span></li>
             </ul>
@@ -112,11 +112,25 @@ export default async function Home() {
                 <h3>Outros livros do autor</h3>
                 <div className="lp-shelf-row">
                   {others.map((b) => (
-                    <Link className="lp-mini-book" href={`/livros/${b.slug}/comprar`} key={b.id}>
-                      <BookCover book={b} />
+                    <div className="lp-mini-book" key={b.id}>
+                      <Link href={`/livros/${b.slug}/comprar`} aria-label={`${b.title}, ${b.subtitle ?? ""}`}>
+                        <BookCover book={b} />
+                      </Link>
                       <b>{b.title}</b>
-                      <span>{b.subtitle} · a partir de {brl(Math.min(...[b.price_physical, b.price_digital].filter((x): x is number => x != null).map(Number)))}</span>
-                    </Link>
+                      {b.subtitle && <span>{b.subtitle}</span>}
+                      <div className="lp-mini-buy">
+                        {b.has_physical && b.price_physical != null && (
+                          <Link className="btn lp-mini-btn" href={`/livros/${b.slug}/comprar`}>
+                            Comprar impresso <small>{brl(Number(b.price_physical))}</small>
+                          </Link>
+                        )}
+                        {b.has_digital && b.price_digital != null && (
+                          <Link className="btn lp-mini-btn lp-mini-btn-ghost" href={`/livros/${b.slug}/comprar?formato=digital`}>
+                            Comprar digital <small>{brl(Number(b.price_digital))}</small>
+                          </Link>
+                        )}
+                      </div>
+                    </div>
                   ))}
                 </div>
               </div>

@@ -185,12 +185,12 @@ insert into public.books (slug, title, subtitle, synopsis, cover_url, price_phys
   ('o-amor-e-o-caminho', 'O Amor é o Caminho', 'Lançamento 2026',
    'Reflexões sobre a existência, as relações humanas e a espiritualidade, escritas com a sensibilidade de um poeta e a sinceridade de um aprendiz. Entre pedras e estrelas, J. Ricardo Temóteo convida você a olhar para a própria caminhada com mais calma e a descobrir, página a página, que o amor é o caminho.',
    '/img/o-amor-e-o-caminho.jpg', 59.90, 29.90, 0),
-  ('informatica-para-a-vida-1', 'Informática para a Vida', 'Volume 1', null, null, 49.90, 24.90, 1),
-  ('informatica-para-a-vida-2', 'Informática para a Vida', 'Volume 2', null, null, 49.90, 24.90, 2),
-  ('smartphone-celular-inteligente-1', 'Smartphone (Celular Inteligente)', 'Volume 1', null, null, 44.90, 22.90, 3),
-  ('celular-na-pratica-1', 'Celular na Prática', 'Volume 1', null, null, 39.90, 19.90, 4),
-  ('celular-na-pratica-2', 'Celular na Prática', 'Volume 2', null, null, 39.90, 19.90, 5),
-  ('celular-na-pratica-3', 'Celular na Prática', 'Volume 3', null, null, 39.90, 19.90, 6);
+  ('informatica-para-a-vida-1', 'Informática para a Vida', 'Volume 1', null, null, 35.90, 16.90, 1),
+  ('informatica-para-a-vida-2', 'Informática para a Vida', 'Volume 2', null, null, 35.90, 16.90, 2),
+  ('smartphone-celular-inteligente-1', 'Smartphone (Celular Inteligente)', 'Volume 1', null, null, 35.90, 16.90, 3),
+  ('celular-na-pratica-1', 'Celular na Prática', 'Volume 1', null, null, 35.90, 16.90, 4),
+  ('celular-na-pratica-2', 'Celular na Prática', 'Volume 2', null, null, 35.90, 16.90, 5),
+  ('celular-na-pratica-3', 'Celular na Prática', 'Volume 3', null, null, 35.90, 16.90, 6);
 
 insert into public.site_settings (id, launch_book_id)
   select 1, id from public.books where slug = 'o-amor-e-o-caminho';

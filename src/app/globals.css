@@ -489,3 +489,14 @@ h1,h2,h3{overflow-wrap:break-word}
 .lp-cover-3d:hover{transform:translateY(-6px)}
 @media (max-width:900px){.lp-cover-3d{max-width:250px}}
 @media (prefers-reduced-motion:reduce){.lp-cover-3d{transition:none}}
+/* outros livros: botões de compra */
+.lp-mini-book{flex-basis:210px}
+.lp-mini-book > a{text-decoration:none;color:inherit}
+.lp-mini-buy{display:flex;flex-direction:column;gap:.45rem;margin-top:.4rem}
+.lp-mini-btn{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:46px;padding:.55rem .8rem;font-size:.85rem;border-radius:10px;background:var(--wine);color:#fff;border:2px solid var(--wine);text-decoration:none}
+.lp-mini-btn small{font-weight:800;white-space:nowrap}
+.lp-mini-btn-ghost{background:transparent;color:var(--wine)}
+.lp-mini-btn:hover{filter:brightness(1.08)}
+:root[data-theme="dark"] .lp-mini-btn-ghost{color:#ffc9d6;border-color:#ffc9d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lp-mini-btn-ghost{color:#ffc9d6;border-color:#ffc9d6}}
+.lp-mini-buy{margin-top:auto;padding-top:.4rem}

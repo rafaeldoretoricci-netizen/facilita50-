@@ -6,11 +6,11 @@ import type { Book, Settings } from "@/lib/types";
 /** Dados de demonstração, usados enquanto o Supabase não está configurado. */
 const DEMO_BOOKS: Book[] = [
   ["o-amor-e-o-caminho", "O Amor é o Caminho", "Lançamento 2026", 59.9, 29.9, "/img/o-amor-e-o-caminho.jpg"],
-  ["informatica-para-a-vida-1", "Informática para a Vida", "Volume 1", 49.9, 24.9, null],
-  ["informatica-para-a-vida-2", "Informática para a Vida", "Volume 2", 49.9, 24.9, null],
-  ["smartphone-celular-inteligente-1", "Smartphone (Celular Inteligente)", "Volume 1", 44.9, 22.9, null],
-  ["celular-na-pratica-1", "Celular na Prática", "Volume 1", 39.9, 19.9, null],
-  ["celular-na-pratica-2", "Celular na Prática", "Volume 2", 39.9, 19.9, null],
+  ["informatica-para-a-vida-1", "Informática para a Vida", "Volume 1", 35.9, 16.9, null],
+  ["informatica-para-a-vida-2", "Informática para a Vida", "Volume 2", 35.9, 16.9, null],
+  ["smartphone-celular-inteligente-1", "Smartphone (Celular Inteligente)", "Volume 1", 35.9, 16.9, null],
+  ["celular-na-pratica-1", "Celular na Prática", "Volume 1", 35.9, 16.9, null],
+  ["celular-na-pratica-2", "Celular na Prática", "Volume 2", 35.9, 16.9, null],
 ].map(([slug, title, subtitle, pf, pd, cover], i) => ({
   id: String(slug),
   slug: String(slug),
