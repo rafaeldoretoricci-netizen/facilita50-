@@ -24,6 +24,12 @@ const WHY = [
   ["Mente ativa e novas amizades", "Aprender coisas novas estimula o cérebro, e aprender em grupo traz convivência, troca e alegria.", "M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"],
 ];
 
+
+/** Livros que têm a capa em 3D para o destaque da página inicial. */
+const COVER_3D: Record<string, string> = {
+  "o-amor-e-o-caminho": "/img/o-amor-e-o-caminho-3d.webp",
+};
+
 export default async function Home() {
   const [books, settings] = await Promise.all([getBooks(), getSettings()]);
   const launch = books.find((b) => b.id === settings.launch_book_id) ?? books[0];
@@ -64,7 +70,12 @@ export default async function Home() {
           <div className="wrap">
             <div className="lp-launch-grid">
               <div className="lp-cover">
-                <BookCover book={launch} className="c lp-cover-img" />
+                {COVER_3D[launch.slug] ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img className="lp-cover-3d" src={COVER_3D[launch.slug]} alt={`Livro ${launch.title}, de ${launch.author}`} width={522} height={723} />
+                ) : (
+                  <BookCover book={launch} className="c lp-cover-img" />
+                )}
               </div>
               <div className="lp-launch-text">
                 <span className="lp-eyebrow lp-eyebrow-dark">Lançamento</span>
