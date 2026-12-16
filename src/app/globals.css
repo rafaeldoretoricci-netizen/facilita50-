@@ -500,3 +500,4 @@ h1,h2,h3{overflow-wrap:break-word}
 :root[data-theme="dark"] .lp-mini-btn-ghost{color:#ffc9d6;border-color:#ffc9d6}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lp-mini-btn-ghost{color:#ffc9d6;border-color:#ffc9d6}}
 .lp-mini-buy{margin-top:auto;padding-top:.4rem}
+.lp-mini-btn:not(.lp-mini-btn-ghost){background:#8c1d3a;border-color:#8c1d3a;color:#fff}
