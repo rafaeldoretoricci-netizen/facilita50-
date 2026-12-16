@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible, Fraunces, Montserrat } from "next/font/google";
 import Header from "@/components/Header";
+import VLibras from "@/components/VLibras";
 import "./globals.css";
 
 const body = Atkinson_Hyperlegible({ subsets: ["latin"], weight: ["400", "700"], style: ["normal", "italic"], variable: "--font-body" });
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <span>Compra segura com Mercado Pago</span>
           </div>
         </footer>
+        <VLibras />
       </body>
     </html>
   );
